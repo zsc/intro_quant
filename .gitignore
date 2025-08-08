@@ -1,0 +1,126 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyTorch
+*.pt
+*.pth
+*.pkl
+*.ckpt
+*.safetensors
+*.bin
+
+# Model weights and checkpoints
+checkpoints/
+weights/
+models/
+pretrained/
+saved_models/
+
+# Calibration and optimization data
+calibration_data/
+*.npy
+rotation_matrices/
+optimized_rotations/
+
+# Logs and outputs
+logs/
+outputs/
+results/
+runs/
+wandb/
+tensorboard/
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Documentation
+docs/_build/
+site/
+
+# Temporary files
+tmp/
+temp/
+cache/
+.cache/
+*.tmp
+*.bak
+
+# Data files
+data/
+datasets/
+corpus/
+*.csv
+*.json
+*.txt
+*.h5
+*.hdf5
+
+# Large files
+*.tar
+*.tar.gz
+*.zip
+*.gz
+
+# Experimental results
+experiments/
+benchmarks/
+evaluations/
+perplexity_results/
+
+# SLURM job files
+*.out
+*.err
+slurm-*.out
+
+# Custom
+rotation_matrix.pt
+test_outputs/
+debug/
